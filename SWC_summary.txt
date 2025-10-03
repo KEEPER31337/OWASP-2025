@@ -1,0 +1,8 @@
+SWC : Speedy Web Compiler
+최신 사양의 JavaScript코드를 브라우저 호환성을 위해 이전 사양으로 트랜스파일
+TypeScript코드를 JavaScript로 컴파일 해주는 역할
+Rust로 작성되어 기존의 TypeScript로 작성된 Babel 혹은 tsc와는 속도의 차이가 크다
+그러나 tsc와 달리 코드를 트랜스파일만 하고 타입체크는 하지 않기 때문에 
+vite프로젝트의 빌드를 수행할 땐 tsc를 사용해 타입 에러를 탐지
+위 문제를 해결하기 위해 STC라는 것이 나왔었으나 개발이 중단
+원인은 TypeScript의 타입체크를 다른 언어로 하기 어렵다는 것
